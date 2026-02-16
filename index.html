@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ================= SEO ================= -->
+<title>Luxury Handmade Jewellery | Elegant Necklaces, Earrings & Accessories</title>
+<meta name="description" content="Premium handmade jewellery collection. Elegant necklaces, earrings and fashion accessories crafted with love. Shop unique designer pieces today.">
+<meta name="keywords" content="handmade jewellery, fashion jewellery, necklaces, earrings, jewellery shop near me, designer jewellery">
+<meta name="author" content="Your Brand Name">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= ROOT ================= */
+:root{
+  --bg:#0c0c0f;
+  --gold:#d4af37;
+  --soft:#f5f5f5;
+  --muted:#b8b8b8;
+  --card:#15151a;
+}
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+  color:var(--soft);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+/* NAV */
+header{
+  position:fixed;
+  width:100%;
+  top:0;
+  backdrop-filter:blur(15px);
+  background:rgba(0,0,0,.6);
+  z-index:1000;
+}
+.nav{
+  max-width:1300px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+}
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  color:var(--gold);
+  font-weight:900;
+}
+nav a{
+  color:var(--soft);
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:500;
+}
+nav a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:url('images/1.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+}
+.hero-overlay{
+  background:rgba(0,0,0,.6);
+  padding:60px;
+  border-radius:20px;
+}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  color:var(--gold);
+}
+.hero p{
+  margin-top:20px;
+  font-size:20px;
+  color:var(--muted);
+}
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:14px 35px;
+  background:var(--gold);
+  color:#000;
+  text-decoration:none;
+  border-radius:50px;
+  font-weight:600;
+}
+
+/* SECTION */
+section{
+  max-width:1300px;
+  margin:120px auto;
+  padding:0 20px;
+}
+.section-title{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:40px;
+  color:var(--gold);
+  margin-bottom:60px;
+}
+
+/* PRODUCTS GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+.card{
+  background:var(--card);
+  border-radius:20px;
+  overflow:hidden;
+  transition:.4s;
+}
+.card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+.card-content{
+  padding:20px;
+}
+.card h3{
+  color:var(--gold);
+}
+.card p{
+  color:var(--muted);
+  font-size:14px;
+}
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* QUOTE SECTION */
+.quote{
+  text-align:center;
+  margin:150px auto;
+  font-size:26px;
+  font-family:'Playfair Display',serif;
+  color:var(--gold);
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  text-align:center;
+  padding:40px;
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* ================= MEDIA QUERY ================= */
+@media(max-width:768px){
+
+  .hero h1{font-size:36px}
+  .hero-overlay{padding:30px}
+  nav{display:none}
+  .section-title{font-size:28px}
+  .card img{height:220px}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">LUXORA</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Collection</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h1>Elegance Redefined</h1>
+    <p>Handcrafted Jewellery Designed To Shine With You</p>
+    <a href="#" class="btn">Explore Collection</a>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section>
+  <h2 class="section-title">Our Premium Collection</h2>
+  <div class="grid">
+
+    <!-- Replace these images with your 10 images -->
+    <div class="card">
+      <img src="jw3.png" alt="Necklace Design">
+      <div class="card-content">
+        <h3>Royal Necklace</h3>
+        <p>Luxury handmade necklace crafted with precision.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="jw1.png" alt="Earrings">
+      <div class="card-content">
+        <h3>Elegant Earrings</h3>
+        <p>Stylish earrings perfect for every occasion.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="jw2.png" alt="Bracelet">
+      <div class="card-content">
+        <h3>Golden Bracelet</h3>
+        <p>Modern handcrafted bracelet collection.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="jw3.png" alt="Handmade Jewellery">
+      <div class="card-content">
+        <h3>Designer Set</h3>
+        <p>Exclusive handmade jewellery set.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="jw2.png" alt="Jewellery">
+      <div class="card-content">
+        <h3>Classic Collection</h3>
+        <p>Timeless elegance in every piece.</p>
